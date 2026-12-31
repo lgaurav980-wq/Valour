@@ -10,7 +10,7 @@
   <meta property="og:description" content="Independent ventures built for the long horizon. Home of Roche v1.1.0, an offline-first music player for Android launching Jan 1, 2027.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lgaurav980-wq.github.io/Valour/">
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="icon" type="image/png" href="./assets/vi-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -237,10 +237,25 @@
       flex-shrink: 0;
     }
 
-    .brand-mark {
-      width: 30px;
-      height: 30px;
+    .brand-mark-wrap {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      overflow: hidden;
       flex-shrink: 0;
+      border: 1px solid var(--gold-line);
+      background: #07080B;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-mark {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.55);
+      display: block;
     }
 
     .brand-text {
@@ -473,11 +488,41 @@
       align-items: center;
     }
 
-    .hero-crest {
-      width: 56px;
-      height: 56px;
+    .hero-crests {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
       margin-bottom: 22px;
-      opacity: 0.94;
+    }
+
+    .hero-crest-wrap {
+      width: 66px;
+      height: 66px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--gold-line);
+      background: #07080B;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-crest {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.52);
+      display: block;
+    }
+
+    .hero-crest-divider {
+      width: 1px;
+      height: 36px;
+      background: linear-gradient(180deg, transparent, var(--gold-line-strong), transparent);
+      flex-shrink: 0;
     }
 
     .hero-eyebrow {
@@ -669,11 +714,26 @@
       margin-bottom: 22px;
     }
 
-    .roche-icon {
-      width: 56px;
-      height: 56px;
-      border-radius: 14px;
+    .roche-icon-wrap {
+      width: 62px;
+      height: 62px;
+      border-radius: 15px;
+      overflow: hidden;
       flex-shrink: 0;
+      background: #000000;
+      border: 1px solid var(--r-border);
+      box-shadow: 0 0 22px rgba(168, 85, 247, 0.22);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .roche-icon {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.28);
+      display: block;
     }
 
     .roche-eyebrow {
@@ -1348,6 +1408,33 @@
       justify-content: space-between;
       gap: 14px;
       flex-wrap: wrap;
+    }
+
+    .solution-title-row {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .solution-icon-wrap {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #000000;
+      border: 1px solid var(--hairline);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .solution-icon {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.28);
+      display: block;
     }
 
     .solution-name {
@@ -2111,7 +2198,9 @@
     <header class="site-header" id="site-header">
       <div class="container nav-inner">
         <a href="#top" class="brand" aria-label="Valour home">
-          <img src="./assets/valour-mark.svg" alt="" class="brand-mark" width="30" height="30">
+          <span class="brand-mark-wrap">
+            <img src="./assets/vi-logo.png" alt="" class="brand-mark" width="32" height="32">
+          </span>
           <span class="brand-text">VALOUR</span>
         </a>
 
@@ -2160,7 +2249,15 @@
       <!-- Hero Section -->
       <section id="top" class="hero">
         <div class="container hero-inner">
-          <img src="./assets/valour-mark.svg" alt="Valour geometric emblem" class="hero-crest" width="58" height="58">
+          <div class="hero-crests">
+            <span class="hero-crest-wrap">
+              <img src="./assets/vi-logo.png" alt="Valour Industries VI emblem" class="hero-crest" width="66" height="66">
+            </span>
+            <span class="hero-crest-divider" aria-hidden="true"></span>
+            <span class="hero-crest-wrap">
+              <img src="./assets/vs-logo.png" alt="Valour Solutions VS emblem" class="hero-crest" width="66" height="66">
+            </span>
+          </div>
           <p class="hero-eyebrow">Valour Industries &amp; Valour Solutions</p>
           <h1 class="hero-title">VALOUR</h1>
           <p class="hero-subbrand">Independent Craft Software &amp; Creative Ecosystem</p>
@@ -2235,7 +2332,9 @@
           <div class="roche-grid">
             <div class="reveal">
               <div class="roche-header-row">
-                <img src="./assets/roche-mark.svg" alt="Roche app emblem" class="roche-icon" width="56" height="56">
+                <span class="roche-icon-wrap">
+                  <img src="./assets/roche-icon.png" alt="Roche app emblem" class="roche-icon" width="62" height="62">
+                </span>
                 <div>
                   <p class="roche-eyebrow">Featured Spotlight &middot; Launching Jan 1, 2027</p>
                   <h2 id="roche-heading" class="roche-title">ROCHE</h2>
@@ -2507,9 +2606,14 @@
             <article class="solution-card reveal" data-status="launching">
               <div>
                 <div class="solution-top">
-                  <div>
-                    <h3 class="solution-name">Roche</h3>
-                    <p class="solution-category">Audio &amp; Local Playback</p>
+                  <div class="solution-title-row">
+                    <span class="solution-icon-wrap">
+                      <img src="./assets/roche-icon.png" alt="Roche app icon" class="solution-icon" width="44" height="44">
+                    </span>
+                    <div>
+                      <h3 class="solution-name">Roche</h3>
+                      <p class="solution-category">Audio &amp; Local Playback</p>
+                    </div>
                   </div>
                   <span class="status-tag launch">Launching Jan 1, 2027</span>
                 </div>
@@ -2616,6 +2720,15 @@
             <div class="orbit-stage">
               <div class="orbit-svg-wrap">
                 <svg class="orbit-svg" viewBox="0 0 600 450" role="group" aria-label="Interactive Valour ecosystem map">
+                  <defs>
+                    <clipPath id="clip-node-vi">
+                      <circle cx="300" cy="56" r="22.5"></circle>
+                    </clipPath>
+                    <clipPath id="clip-node-vs">
+                      <circle cx="452" cy="112" r="22.5"></circle>
+                    </clipPath>
+                  </defs>
+
                   <!-- Concentric orbital guides -->
                   <circle class="orbit-ring" cx="300" cy="225" r="105"></circle>
                   <circle class="orbit-ring" cx="300" cy="225" r="172"></circle>
@@ -2640,14 +2753,14 @@
                   <g class="eco-svg-node active" data-node="valourindustries" role="button" tabindex="0" aria-label="Select @valourindustries">
                     <circle class="node-ring" cx="300" cy="56" r="32"></circle>
                     <circle class="node-bg" cx="300" cy="56" r="24"></circle>
-                    <text class="node-code" x="300" y="56">VI</text>
+                    <image href="./assets/vi-logo.png" x="265" y="21" width="70" height="70" clip-path="url(#clip-node-vi)" preserveAspectRatio="xMidYMid slice"></image>
                     <text class="node-label" x="300" y="96">@valourindustries</text>
                   </g>
 
                   <g class="eco-svg-node" data-node="valour.solutions" role="button" tabindex="0" aria-label="Select @valour.solutions">
                     <circle class="node-ring" cx="452" cy="112" r="32"></circle>
                     <circle class="node-bg" cx="452" cy="112" r="24"></circle>
-                    <text class="node-code" x="452" y="112">VS</text>
+                    <image href="./assets/vs-logo.png" x="417" y="77" width="70" height="70" clip-path="url(#clip-node-vs)" preserveAspectRatio="xMidYMid slice"></image>
                     <text class="node-label" x="452" y="152">@valour.solutions</text>
                   </g>
 
@@ -2765,7 +2878,9 @@
         <div class="footer-top">
           <div class="footer-brand">
             <a href="#top" class="brand" aria-label="Back to top">
-              <img src="./assets/valour-mark.svg" alt="" class="brand-mark" width="28" height="28">
+              <span class="brand-mark-wrap">
+                <img src="./assets/vi-logo.png" alt="" class="brand-mark" width="32" height="32">
+              </span>
               <span class="brand-text">VALOUR</span>
             </a>
             <p>
