@@ -3,7 +3,8 @@
 Official website and release hub for **Valour Industries** and **Valour Solutions**.
 
 **Live Site:** https://lgaurav980-wq.github.io/Valour/
-**Latest Releases:** https://github.com/lgaurav980-wq/Valour/releases/latest
+**Download Roche v1.1.0 (Direct APK):** https://github.com/lgaurav980-wq/Valour/releases/latest/download/Roche.apk
+**Release Notes (v1.1.0):** https://github.com/lgaurav980-wq/Valour/releases/tag/v1.1.0
 **Support Portal:** https://valoursupport.valourd8.workers.dev
 
 > Independent ventures built for the long horizon.
@@ -18,12 +19,16 @@ Valour Industries sets the umbrella vision while Valour Solutions designs focuse
 
 ## Valour Solutions Lineup
 
-### Roche (v1.1.0, Launching Jan 1, 2027)
+### Roche (v1.1.0, AVAILABLE NOW)
 Offline local music player for Android.
 
+- **Status:** AVAILABLE NOW
+- **Version:** `v1.1.0`
+- **Format:** Android APK (`Roche.apk`, `6.33 MB`)
+- **Network:** Zero Internet
 - **Package:** `com.valour.roche`
-- **Release Asset:** `Roche.apk` (~5.74 MiB)
-- **Download:** [GitHub Releases (Latest)](https://github.com/lgaurav980-wq/Valour/releases/latest)
+- **Direct Download (Zero Login):** [Download Roche.apk](https://github.com/lgaurav980-wq/Valour/releases/latest/download/Roche.apk)
+- **Release Notes:** [v1.1.0 Release Notes](https://github.com/lgaurav980-wq/Valour/releases/tag/v1.1.0)
 - **Permissions:** Zero `INTERNET`, zero `RECORD_AUDIO`, and zero `SYSTEM_ALERT_WINDOW`
 - **Key Features:**
   - 4 native isolated widgets (including Retro MP4)

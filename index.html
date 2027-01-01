@@ -7,7 +7,7 @@
   <meta name="description" content="Official hub for Valour Industries and Valour Solutions. Independent ventures built for the long horizon, featuring Roche v1.1.0 offline Android music player, Stone, Scarlett, and Snorush.">
   <meta name="theme-color" content="#07080B">
   <meta property="og:title" content="Valour Industries &amp; Valour Solutions">
-  <meta property="og:description" content="Independent ventures built for the long horizon. Home of Roche v1.1.0, an offline-first music player for Android launching Jan 1, 2027.">
+  <meta property="og:description" content="Independent ventures built for the long horizon. Home of Roche v1.1.0, an offline-first music player for Android, available now.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lgaurav980-wq.github.io/Valour/">
   <link rel="icon" type="image/png" href="./assets/vi-logo.png">
@@ -892,6 +892,24 @@
       gap: 12px;
     }
 
+    .roche-release-meta {
+      margin-top: 14px;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      color: #9A95A5;
+      line-height: 1.6;
+    }
+
+    .roche-release-meta a {
+      color: var(--r-purple-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .roche-release-meta a:hover {
+      color: #FFFFFF;
+    }
+
     .btn-roche-primary {
       background: linear-gradient(180deg, #A855F7 0%, #9333EA 100%);
       color: #FFFFFF;
@@ -1487,6 +1505,13 @@
       gap: 12px;
       padding-top: 16px;
       border-top: 1px solid var(--hairline);
+    }
+
+    .solution-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
     }
 
     .solution-tags {
@@ -2274,8 +2299,8 @@
               <span class="meta-item-value">Offline First</span>
             </div>
             <div>
-              <span class="meta-item-label">First Launch</span>
-              <span class="meta-item-value">Jan 1, 2027</span>
+              <span class="meta-item-label">Roche v1.1.0</span>
+              <span class="meta-item-value">Available Now</span>
             </div>
             <div>
               <span class="meta-item-label">Current Status</span>
@@ -2336,7 +2361,7 @@
                   <img src="./assets/roche-icon.png" alt="Roche app emblem" class="roche-icon" width="62" height="62">
                 </span>
                 <div>
-                  <p class="roche-eyebrow">Featured Spotlight &middot; Launching Jan 1, 2027</p>
+                  <p class="roche-eyebrow">Featured Spotlight &middot; AVAILABLE NOW</p>
                   <h2 id="roche-heading" class="roche-title">ROCHE</h2>
                 </div>
               </div>
@@ -2348,7 +2373,7 @@
               <div class="roche-meta-grid">
                 <div class="roche-meta-box">
                   <span class="roche-meta-key">Release Version</span>
-                  <span class="roche-meta-val">v1.1.0 (Roche.apk)</span>
+                  <span class="roche-meta-val">v1.1.0</span>
                 </div>
                 <div class="roche-meta-box">
                   <span class="roche-meta-key">Package Name</span>
@@ -2356,11 +2381,11 @@
                 </div>
                 <div class="roche-meta-box">
                   <span class="roche-meta-key">APK Size</span>
-                  <span class="roche-meta-val">~5.74 MiB</span>
+                  <span class="roche-meta-val">6.33 MB</span>
                 </div>
                 <div class="roche-meta-box">
-                  <span class="roche-meta-key">Launch Date</span>
-                  <span class="roche-meta-val">Jan 1, 2027</span>
+                  <span class="roche-meta-key">Format &amp; Network</span>
+                  <span class="roche-meta-val">Android APK &middot; Zero Internet</span>
                 </div>
               </div>
 
@@ -2410,13 +2435,17 @@
               </ul>
 
               <div class="roche-actions">
-                <a href="https://github.com/lgaurav980-wq/Valour/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-roche-primary">
-                  Download Releases
+                <a href="https://github.com/lgaurav980-wq/Valour/releases/latest/download/Roche.apk" rel="noopener noreferrer" download="Roche.apk" class="btn btn-roche-primary">
+                  Download Roche.apk
                 </a>
                 <button type="button" class="btn btn-roche-outline" data-open-modal="apk-modal">
                   APK Install &amp; Verification
                 </button>
               </div>
+              <p class="roche-release-meta">
+                v1.1.0 &middot; 6.33 MB &middot; Android APK &middot; Zero Internet &middot; Direct download (no login) &middot;
+                <a href="https://github.com/lgaurav980-wq/Valour/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Release Notes</a>
+              </p>
             </div>
 
             <!-- Interactive Pitch Black + Purple Preview Deck -->
@@ -2598,7 +2627,7 @@
 
           <div class="filter-bar reveal" role="tablist" aria-label="Filter Valour Solutions lineup">
             <button type="button" class="filter-btn" role="tab" data-filter="all" aria-selected="true">All</button>
-            <button type="button" class="filter-btn" role="tab" data-filter="launching" aria-selected="false">Launching Jan 1</button>
+            <button type="button" class="filter-btn" role="tab" data-filter="launching" aria-selected="false">Available Now</button>
             <button type="button" class="filter-btn" role="tab" data-filter="coming-soon" aria-selected="false">Coming Soon</button>
           </div>
 
@@ -2615,7 +2644,7 @@
                       <p class="solution-category">Audio &amp; Local Playback</p>
                     </div>
                   </div>
-                  <span class="status-tag launch">Launching Jan 1, 2027</span>
+                  <span class="status-tag launch">AVAILABLE NOW</span>
                 </div>
                 <p class="solution-desc">
                   Offline local music player for Android with zero internet permission, four native isolated widgets including Retro MP4, 1080x1920 Story Card export, A to B Loop, audio trimming, and L/R stereo balance.
@@ -2623,11 +2652,15 @@
               </div>
               <div class="solution-footer">
                 <div class="solution-tags">
-                  <span class="solution-chip">Android</span>
                   <span class="solution-chip">v1.1.0</span>
-                  <span class="solution-chip">~5.74 MiB</span>
+                  <span class="solution-chip">6.33 MB</span>
+                  <span class="solution-chip">Android APK</span>
+                  <span class="solution-chip">Zero Internet</span>
                 </div>
-                <a href="#roche" class="solution-link">Spotlight &rarr;</a>
+                <div class="solution-actions">
+                  <a href="https://github.com/lgaurav980-wq/Valour/releases/latest/download/Roche.apk" rel="noopener noreferrer" download="Roche.apk" class="solution-link">Download APK &darr;</a>
+                  <a href="#roche" class="solution-link">Spotlight &rarr;</a>
+                </div>
               </div>
             </article>
 
@@ -2903,7 +2936,8 @@
               <ul class="footer-list">
                 <li><a href="https://valoursupport.valourd8.workers.dev" target="_blank" rel="noopener noreferrer">Support Portal</a></li>
                 <li><a href="https://github.com/lgaurav980-wq/Valour" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
-                <li><a href="https://github.com/lgaurav980-wq/Valour/releases/latest" target="_blank" rel="noopener noreferrer">Latest Releases</a></li>
+                <li><a href="https://github.com/lgaurav980-wq/Valour/releases/latest/download/Roche.apk" rel="noopener noreferrer" download="Roche.apk">Download Roche.apk</a></li>
+                <li><a href="https://github.com/lgaurav980-wq/Valour/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Release Notes (v1.1.0)</a></li>
                 <li><button type="button" data-open-modal="privacy-modal">Offline Privacy Policy</button></li>
               </ul>
             </div>
@@ -2983,7 +3017,7 @@
       <div class="modal-body">
         <h3>Official Distribution</h3>
         <p>
-          Download <code>Roche.apk</code> (~5.74 MiB, package <code>com.valour.roche</code>) exclusively from the official GitHub Releases page once live on Jan 1, 2027. Do not install re-uploaded mirrors.
+          Download <code>Roche.apk</code> (v1.1.0, 6.33 MB, Android APK, Zero Internet, package <code>com.valour.roche</code>) directly from the official GitHub Release with zero login required. Do not install re-uploaded mirrors.
         </p>
 
         <h3>Verify File Integrity (SHA-256)</h3>
@@ -3008,7 +3042,7 @@
 
         <h3>Android Installation Steps</h3>
         <ol>
-          <li>Download <code>Roche.apk</code> from the latest official GitHub Release.</li>
+          <li>Download <code>Roche.apk</code> directly using the button below (or from the official v1.1.0 GitHub Release).</li>
           <li>Open the file on Android and grant temporary install access only to the browser or file manager you trust.</li>
           <li>Confirm the app name is <strong>Roche</strong> and complete installation.</li>
           <li>Revoke the temporary install permission afterward for clean device hygiene.</li>
@@ -3016,7 +3050,8 @@
       </div>
 
       <div class="modal-footer">
-        <a href="https://github.com/lgaurav980-wq/Valour/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-roche-primary">Open Releases</a>
+        <a href="https://github.com/lgaurav980-wq/Valour/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer" class="btn btn-roche-outline">Release Notes</a>
+        <a href="https://github.com/lgaurav980-wq/Valour/releases/latest/download/Roche.apk" rel="noopener noreferrer" download="Roche.apk" class="btn btn-roche-primary">Download Roche.apk</a>
         <button type="button" class="btn btn-roche-outline" data-close-modal>Close</button>
       </div>
     </div>
